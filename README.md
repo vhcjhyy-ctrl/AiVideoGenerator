@@ -15,3 +15,18 @@
 <h4>Credits</h4>
 <a>Runway API by RapidApi</a>
 
+---
+
+## آيويا | Ayoya — Novel Library
+
+تمت إضافة مشروع قارئ الروايات **آيويا** في مجلد مستقل باسم `Ayoya` على فرع `ayoya-library`، دون المساس بفرع `master` أو مشروع توليد الفيديو.
+
+- [تعليمات تهيئة وتشغيل آيويا](AYOYA-SETUP.md)
+- [المصدر المفتوح الأصلي](https://github.com/gmathi/NovelLibrary)
+- [ملف تخصيص اسم آيويا](ayoya-branding.patch)
+
+حمّل المشروع الفرعي بعد استنساخ هذا الفرع عبر:
+
+```bash
+git submodule update --init --recursive
+```
