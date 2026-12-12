@@ -1,0 +1,3 @@
+[submodule "Ayoya"]
+	path = Ayoya
+	url = https://github.com/gmathi/NovelLibrary.git
